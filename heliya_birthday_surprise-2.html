@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برای هلیا 💗</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; overflow-x:hidden;
+    font-family:Tahoma,Arial,sans-serif; color:#713c58;
+    background:radial-gradient(circle at 20% 15%,#fff5fa 0,#ffe8f2 38%,#f8d8e8 100%);
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 80% 75%,#fff8 0 2px,transparent 3px);background-size:45px 45px;opacity:.5}
+  .float{position:fixed;bottom:-40px;opacity:.55;animation:rise linear infinite;pointer-events:none}
+  @keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+  .wrap{width:min(100%,680px);text-align:center;position:relative;z-index:1}
+  .tag{font-size:13px;letter-spacing:1px;color:#b56d8e;margin-bottom:16px}
+  h1{font-size:clamp(28px,7vw,43px);margin:0 0 10px;color:#a94e78}
+  .sub{font-size:15px;line-height:2;margin:0 auto 25px;max-width:440px}
+  .envelope-area{height:245px;display:grid;place-items:center;perspective:900px}
+  .envelope{position:relative;width:min(330px,85vw);height:190px;background:#e99bb9;border-radius:12px;box-shadow:0 18px 35px #a94e7833;cursor:pointer;transition:transform .35s}
+  .envelope:hover{transform:translateY(-5px)}
+  .envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,transparent 49%,#d87fa3 50%),linear-gradient(220deg,transparent 49%,#d87fa3 50%);clip-path:polygon(0 100%,50% 43%,100% 100%);border-radius:0 0 12px 12px}
+  .flap{position:absolute;inset:0 0 auto;height:110px;background:#f4b4cb;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:3;filter:drop-shadow(0 3px 2px #9f496522)}
+  .seal{position:absolute;z-index:4;left:50%;top:92px;transform:translateX(-50%);font-size:31px;transition:opacity .3s}
+  .letter-mini{position:absolute;left:8%;top:18px;width:84%;height:145px;border-radius:8px;background:#fff9fc;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:bold;color:#b65b83;transition:transform .7s;z-index:2}
+  .envelope.open .flap{transform:rotateX(180deg);z-index:1}
+  .envelope.open .letter-mini{transform:translateY(-75px)}
+  .envelope.open .seal{opacity:0}
+  .hint{font-size:13px;color:#a76b86;margin-top:3px}
+  button{border:0;border-radius:999px;background:#c85f8d;color:white;padding:13px 25px;font: bold 15px Tahoma;cursor:pointer;box-shadow:0 7px 18px #b85b8533;transition:.2s}
+  button:hover{transform:translateY(-2px);background:#b94f7e}
+  .letter{display:none;text-align:right;background:#fffafd;border:1px solid #f4c9da;border-radius:22px;padding:clamp(20px,5vw,34px);margin:22px auto 0;box-shadow:0 16px 40px #a94e781a;line-height:2.25;white-space:pre-wrap;font-size:15px}
+  .letter.show{display:block;animation:appear .8s ease both}
+  @keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+  .letter p{margin:0}
+  .signature{text-align:left;color:#b34f7d;font-weight:bold;margin-top:18px}
+  .final{display:none;margin:22px auto 0}
+  .final.show{display:block;animation:appear .6s ease both}
+  .final h2{color:#b34f7d;font-size:clamp(25px,6vw,36px);margin:0 0 8px}
+  .small{font-size:12px;color:#ae7890;margin-top:22px}
+  @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main class="wrap">
+  <div class="tag">یک سورپرایز کوچولو برای یک آدم خیلی خاص</div>
+  <h1>تولدت مبارک هلیااا 💗</h1>
+  <p class="sub">یه نامه کوچولو برات دارم...<br>فقط مال خودته، پس بازش کن دختر فرفری!</p>
+
+  <div class="envelope-area">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="باز کردن نامه">
+      <div class="letter-mini">برای هلیای ناناز 💌</div>
+      <div class="flap"></div>
+      <div class="seal">💗</div>
+    </div>
+  </div>
+  <div class="hint" id="hint">روی پاکت بزن تا نامه باز بشه</div>
+  <button id="openBtn">باز کردن نامه 💌</button>
+
+  <section class="letter" id="letter" aria-live="polite">
+    <p>سلاام دخترر نانازهههه تولدتتت مبارکککک لیلیلیلیلیلیلیلیلیلیلیلیلیلیلیلی
+
+عمر من همه کس منن زندگیه من تولدت مبارک قربون شکل ماهت بشم.💞💋
+دوباره هم باهم امروز رو جشن گرفتیم اما دور از هم....
+امیدوارم سال بعد بتونم امسالو کنار خودت جشن بگیریم فرفریه من💘🫂
+
+وای نمیدونم چجوری بگم
+از زمانی که اومدی تو زندگیم تا الان
+زندگیمو رنگی رنگی کردی😭
+کنار تو زندگیم خیلی قشنگ تره
+چون تو خوشگل ترین، بامزه ترین، ناز ترین دختر منی💖💖💖💘💘💘💘
+
+دلم میخواد بزرگ شدنتو کنار خودم ببینم
+البته که فک کنم به حدی رسیدیم که بزرگ شده باشیم از لحاظ ظاهری دیگه😂
+اینم از نامه تبریک من به تو دخترهه
+قربون چشمای ماهت بشم
+عاشقتممم میمیرممم براتتت همه کسمم
+دار و ندار من💋💋💋💋💋💞</p>
+    <div class="signature">مثل همیشه اینطوری تمومش میکنم<br>معشوق تو<br>امیر ✉️💖💋</div>
+  </section>
+
+  <div class="final" id="final">
+    <h2>تولدت مبارک فرفری من! 🎂💞</h2>
+    <div>امیدوارم امسال پر از اتفاقای قشنگ برات باشه ✨</div>
+    <div style="font-size:30px;margin-top:12px">💗 💖 💘 💞 💗</div>
+  </div>
+  <div class="small">با کلی عشق، از طرف امیر ✉️</div>
+</main>
+<script>
+  const envelope=document.getElementById('envelope');
+  const btn=document.getElementById('openBtn');
+  const letter=document.getElementById('letter');
+  const final=document.getElementById('final');
+  const hint=document.getElementById('hint');
+  function openLetter(){
+    if(letter.classList.contains('show')) return;
+    envelope.classList.add('open');
+    hint.textContent='نامه مخصوص توئه 💗';
+    btn.style.display='none';
+    setTimeout(()=>{letter.classList.add('show');final.classList.add('show');},550);
+    for(let i=0;i<24;i++){
+      const h=document.createElement('span');
+      h.className='float';h.textContent=['💗','💖','💕','✨'][i%4];
+      h.style.left=Math.random()*100+'vw';
+      h.style.fontSize=(16+Math.random()*18)+'px';
+      h.style.animationDuration=(4+Math.random()*4)+'s';
+      h.style.animationDelay=(Math.random()*1.5)+'s';
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(),9000);
+    }
+  }
+  btn.addEventListener('click',openLetter);
+  envelope.addEventListener('click',openLetter);
+  envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
